@@ -1,0 +1,1 @@
+"""Internal read-only API."""

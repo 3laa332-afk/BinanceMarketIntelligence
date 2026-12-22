@@ -1,0 +1,88 @@
+{
+  "version": "full-intelligence-1.0",
+  "symbol": "ADAUSDT",
+  "market": "spot",
+  "generated_at": "2026-12-08T12:00:00+00:00",
+  "price": 1.125,
+  "price_change_pct": 0.8,
+  "quote_volume": 850000000.0,
+  "fresh": true,
+  "universe": {
+    "fresh": true,
+    "btc_dominance_pct": 57.2,
+    "usdt_dominance_pct": 8.4,
+    "market_cap_change_24h_pct": 0.8,
+    "regime_label": "accumulation",
+    "regime_summary": "BTC dominance stable, altcoins lagging",
+    "scalping_filter": "neutral",
+    "active_symbols": {
+      "spot": 150,
+      "futures": 145
+    }
+  },
+  "derivatives": {
+    "funding_rate_pct": 0.003,
+    "funding_state": "normal",
+    "funding_zscore": 0.1,
+    "open_interest": 420.0,
+    "open_interest_change_pct": 0.5,
+    "open_interest_zscore": 0.2,
+    "price_oi_classification": "price_up_oi_stable",
+    "derivatives_description": "Price rising, OI stable - cautious optimism",
+    "liquidations_1m": 180000.0
+  },
+  "basis": {
+    "readiness": "ready",
+    "basis_pct": 0.1,
+    "basis_state": "contango",
+    "mark_basis_pct": 0.12,
+    "robust_zscore": 0.0,
+    "movement": "stable"
+  },
+  "orderbook_flow": {
+    "spread_bps": 4.2,
+    "imbalance": 0.05,
+    "delta": 120000.0,
+    "cvd": 350000.0,
+    "volume_zscore": 0.1,
+    "trade_rate": 35.0,
+    "walls": [
+      {
+        "side": "bid",
+        "price": 1.118,
+        "notional_usdt": 450000.0,
+        "distance_pct": 0.62,
+        "robust_zscore": 1.2
+      }
+    ],
+    "liquidity_gaps": [],
+    "large_trade": {
+      "side": "buy",
+      "notional": 350000.0,
+      "price": 1.125
+    }
+  },
+  "regime_signal": {
+    "regime": "neutral",
+    "signal_score": 0.15,
+    "signal_confidence": 0.4,
+    "signal_summary": "Low conviction, range-bound",
+    "risk_level": "low",
+    "data_fresh": true
+  },
+  "chart": {
+    "interval": "4h",
+    "trend": "neutral",
+    "last_price": 1.125,
+    "ema20": 1.120,
+    "ema50": 1.115,
+    "ema200": 1.080,
+    "rsi14": 52.0,
+    "macd_histogram": 0.002,
+    "support": 1.105,
+    "resistance": 1.150,
+    "signal_status": "hold",
+    "signal_strength": 0.15
+  },
+  "news": []
+}

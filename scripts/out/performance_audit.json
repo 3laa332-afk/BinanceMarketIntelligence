@@ -1,0 +1,11 @@
+{
+  "news_fetch_seconds": 2.701404999999795,
+  "article_generation_seconds": 14.594719499999883,
+  "scenario_present": true,
+  "scenario_bias": "neutral",
+  "scenario_confidence": 0.0,
+  "draft_creation_seconds": 0.19429149999996298,
+  "draft_id": "draft-2b7695440535436e89f399bb8b8b2b72",
+  "render_final_seconds": 0.006147500000224682,
+  "final_post_length": 1254
+}

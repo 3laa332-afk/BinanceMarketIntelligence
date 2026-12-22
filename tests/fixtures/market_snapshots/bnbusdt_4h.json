@@ -1,0 +1,102 @@
+{
+  "version": "full-intelligence-1.0",
+  "symbol": "BNBUSDT",
+  "market": "spot",
+  "generated_at": "2026-12-08T12:00:00+00:00",
+  "price": 685.0,
+  "price_change_pct": -1.8,
+  "quote_volume": 2100000000.0,
+  "fresh": true,
+  "universe": {
+    "fresh": true,
+    "btc_dominance_pct": 57.2,
+    "usdt_dominance_pct": 8.4,
+    "market_cap_change_24h_pct": 0.8,
+    "regime_label": "accumulation",
+    "regime_summary": "BTC dominance stable, altcoins lagging",
+    "scalping_filter": "neutral",
+    "active_symbols": {
+      "spot": 150,
+      "futures": 145
+    }
+  },
+  "derivatives": {
+    "funding_rate_pct": -0.005,
+    "funding_state": "negative",
+    "funding_zscore": -1.2,
+    "open_interest": 980.0,
+    "open_interest_change_pct": -3.1,
+    "open_interest_zscore": -1.1,
+    "price_oi_classification": "price_down_oi_down",
+    "derivatives_description": "Declining OI with price - bearish",
+    "liquidations_1m": 520000.0
+  },
+  "basis": {
+    "readiness": "ready",
+    "basis_pct": 0.08,
+    "basis_state": "contango",
+    "mark_basis_pct": 0.1,
+    "robust_zscore": -0.3,
+    "movement": "narrowing"
+  },
+  "orderbook_flow": {
+    "spread_bps": 2.8,
+    "imbalance": -0.15,
+    "delta": -800000.0,
+    "cvd": -1800000.0,
+    "volume_zscore": -0.5,
+    "trade_rate": 45.0,
+    "walls": [
+      {
+        "side": "ask",
+        "price": 695.0,
+        "notional_usdt": 1200000.0,
+        "distance_pct": 1.46,
+        "robust_zscore": 1.6
+      }
+    ],
+    "liquidity_gaps": [
+      {
+        "direction": "down",
+        "width_pct": 0.9,
+        "vacuum_score": 1.4
+      }
+    ],
+    "large_trade": {
+      "side": "sell",
+      "notional": 1200000.0,
+      "price": 685.0
+    }
+  },
+  "regime_signal": {
+    "regime": "bearish",
+    "signal_score": -0.42,
+    "signal_confidence": 0.58,
+    "signal_summary": "Bearish structure with negative funding",
+    "risk_level": "high",
+    "data_fresh": true
+  },
+  "chart": {
+    "interval": "4h",
+    "trend": "bearish",
+    "last_price": 685.0,
+    "ema20": 695.0,
+    "ema50": 705.0,
+    "ema200": 680.0,
+    "rsi14": 38.0,
+    "macd_histogram": -2.1,
+    "support": 670.0,
+    "resistance": 710.0,
+    "signal_status": "sell",
+    "signal_strength": 0.45
+  },
+  "news": [
+    {
+      "title": "BNB Chain TVL declines 8% this week",
+      "sentiment": "bearish",
+      "event_type": "ecosystem",
+      "importance": "medium",
+      "published_at": "2026-12-08T02:00:00+00:00"
+    }
+  ]
+}

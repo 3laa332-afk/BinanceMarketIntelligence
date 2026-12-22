@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "ego-browser": {
+      "commit": "aa6659cf86bb3e0e16625baa1d5785bbad0e38f5",
+      "computedHash": "4d293e4fdc8418585cb788e40adc6d12f646f7cb1c4ea0c97a373fbd24c88eca",
+      "skillPath": "skills/ego-browser/SKILL.md",
+      "source": "citrolabs/ego-lite",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

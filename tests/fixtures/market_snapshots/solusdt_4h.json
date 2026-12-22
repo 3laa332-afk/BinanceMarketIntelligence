@@ -1,0 +1,109 @@
+{
+  "version": "full-intelligence-1.0",
+  "symbol": "SOLUSDT",
+  "market": "spot",
+  "generated_at": "2026-12-08T12:00:00+00:00",
+  "price": 238.5,
+  "price_change_pct": 3.2,
+  "quote_volume": 4800000000.0,
+  "fresh": true,
+  "universe": {
+    "fresh": true,
+    "btc_dominance_pct": 57.2,
+    "usdt_dominance_pct": 8.4,
+    "market_cap_change_24h_pct": 0.8,
+    "regime_label": "accumulation",
+    "regime_summary": "BTC dominance stable, altcoins lagging",
+    "scalping_filter": "neutral",
+    "active_symbols": {
+      "spot": 150,
+      "futures": 145
+    }
+  },
+  "derivatives": {
+    "funding_rate_pct": 0.025,
+    "funding_state": "elevated",
+    "funding_zscore": 1.8,
+    "open_interest": 1250.0,
+    "open_interest_change_pct": 5.2,
+    "open_interest_zscore": 1.5,
+    "price_oi_classification": "price_up_oi_up",
+    "derivatives_description": "Strong OI growth with price - bullish",
+    "liquidations_1m": 320000.0
+  },
+  "basis": {
+    "readiness": "ready",
+    "basis_pct": 0.22,
+    "basis_state": "contango",
+    "mark_basis_pct": 0.25,
+    "robust_zscore": 0.8,
+    "movement": "widening"
+  },
+  "orderbook_flow": {
+    "spread_bps": 3.5,
+    "imbalance": 0.22,
+    "delta": 850000.0,
+    "cvd": 2100000.0,
+    "volume_zscore": 1.8,
+    "trade_rate": 95.0,
+    "walls": [
+      {
+        "side": "bid",
+        "price": 235.0,
+        "notional_usdt": 1500000.0,
+        "distance_pct": 1.5,
+        "robust_zscore": 2.5
+      }
+    ],
+    "liquidity_gaps": [
+      {
+        "direction": "up",
+        "width_pct": 1.2,
+        "vacuum_score": 2.0
+      }
+    ],
+    "large_trade": {
+      "side": "buy",
+      "notional": 800000.0,
+      "price": 238.5
+    }
+  },
+  "regime_signal": {
+    "regime": "bullish",
+    "signal_score": 0.78,
+    "signal_confidence": 0.72,
+    "signal_summary": "Strong momentum with volume confirmation",
+    "risk_level": "medium-high",
+    "data_fresh": true
+  },
+  "chart": {
+    "interval": "4h",
+    "trend": "bullish",
+    "last_price": 238.5,
+    "ema20": 232.0,
+    "ema50": 225.0,
+    "ema200": 208.0,
+    "rsi14": 68.0,
+    "macd_histogram": 1.85,
+    "support": 230.0,
+    "resistance": 245.0,
+    "signal_status": "buy",
+    "signal_strength": 0.72
+  },
+  "news": [
+    {
+      "title": "Solana mobile stack adoption accelerates",
+      "sentiment": "bullish",
+      "event_type": "protocol",
+      "importance": "medium",
+      "published_at": "2026-12-08T04:00:00+00:00"
+    },
+    {
+      "title": "Major DeFi protocol launches on Solana",
+      "sentiment": "bullish",
+      "event_type": "ecosystem",
+      "importance": "high",
+      "published_at": "2026-12-07T22:00:00+00:00"
+    }
+  ]
+}

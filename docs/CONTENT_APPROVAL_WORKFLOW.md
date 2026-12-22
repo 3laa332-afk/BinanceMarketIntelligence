@@ -1,0 +1,17 @@
+# Content approval workflow
+
+`accepted draft → pending/awaiting_review → viewed/deferred/revision_requested → approved or rejected/expired/invalidated`.
+
+In `MANUAL_REVIEW`, an authorized human reviewer must pass the complete approval gate. In `AUTO`, the operations worker runs the same gate as `system_auto`. The three configured Square signals (dominance crossings, volume expansions, and corroborated live order-book walls) can use this path; liquidation bursts, liquidity vacuums, large-trade clusters, and CVD divergences still require an authorized human. `PAUSED` stops the publisher. A trade-scenario draft also requires valid, unexpired levels and a matching `$coin` tag at approval and publish time. Rejection records a reason and prevents automatic requeue. Regeneration invokes the existing writer and creates a new draft rather than editing facts/text in place. Preferred selection is transactionally unique per event and does not imply publication.
+
+## Binance Square signal selection and pacing
+
+The Square writer's scheduled scan creates candidates for a new `BTC.D`/`USDT.D` level crossing, volume expansion at positive `z-score >= 3` with observed USDT volume, or a live order-book wall at `z-score >= 3` supported by current depth and positive observed volume. It also permits an evidence-backed live-ranking fallback only when its rank is in the top five; normal freshness, fact, compliance, similarity, approval, and publisher gates still apply. When several drafts are ready, the publisher prioritizes event quality, confidence, completeness, evidence, and measured signal strength before using recent content-category frequency as a tie-breaker.
+
+The publisher defaults to a 180-minute global cooldown, a 360-minute per-symbol cooldown, and at most six successful posts per UTC day. Every route that can execute a post funnels through the same publisher method, which checks the shared database gate immediately before calling Binance; the scheduler also checks it before selecting a draft. `content_publish_records.published_at` is the durable source for the last successful post and UTC-day count, so manual execution and automatic publishing share the same history. Configure `SQUARE_GLOBAL_COOLDOWN_MINUTES`, `SQUARE_SYMBOL_COOLDOWN_MINUTES`, and `SQUARE_DAILY_POST_LIMIT` in `.env`; restarting the service applies changes.
+
+`SQUARE_EXCLUDED_STABLECOINS` accepts a comma-separated list or JSON array of base-asset symbols. The defaults are `USDC,FDUSD,DAI,TUSD,USDE,BUSD,USDP,USD1`; the filter rejects those assets as the traded base (for example `USDCUSDT`) during both draft generation and final publish validation, but does not reject another asset merely because it is quoted in USDC (for example `BTCUSDC`).
+
+`GET /api/square-publisher/health` reports the latest database-verified UTC-day count and gate reason from the publisher's most recent scheduler check, along with active limits and the next eligible time; this avoids rescanning publish history for every health request. Cooldowns do not alter the existing review/approval gates, and high-signal liquidity events still require human approval even when `publishing_mode=AUTO`.
+
+To enable the integration, set `CONTENT_WRITER_ENABLED=true` and `SQUARE_PUBLISHER_ENABLED=true`, then point `SQUARE_CREDENTIAL_FILE` to the existing external credential file. Keep Telegram review allowlists configured for human approvals. The example environment file contains no credentials.

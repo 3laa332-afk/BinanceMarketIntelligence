@@ -1,0 +1,801 @@
+[
+  {
+    "draft_id": "rec-draft-c496145e99-1797213685",
+    "symbol": "BTCUSDT",
+    "bias": "bearish",
+    "confidence": 75,
+    "entry": 47400.0,
+    "target": 43836.0,
+    "stop": 4.0,
+    "status": "stopped_out",
+    "opened_at": "2026-12-14T02:01:25.961093+00:00",
+    "close_price": 47183.52,
+    "closed_at": "2026-12-14T02:02:05.784920+00:00"
+  },
+  {
+    "draft_id": "rec-draft-80cb143b37-1797214306",
+    "symbol": "BTCUSDT",
+    "bias": "bearish",
+    "confidence": 65,
+    "entry": 47400.0,
+    "target": 46500.0,
+    "stop": 48164.16,
+    "status": "target_hit",
+    "opened_at": "2026-12-14T02:11:46.431876+00:00",
+    "last_checked_at": "2026-12-14T18:00:00+00:00",
+    "close_price": 46500.0,
+    "closed_at": "2026-12-14T18:04:59.999000+00:00"
+  },
+  {
+    "draft_id": "rec-draft-99c32ed7d8-1797214721",
+    "symbol": "BTCUSDT",
+    "bias": "bearish",
+    "confidence": 65,
+    "entry": 47400.0,
+    "target": 46500.0,
+    "stop": 48164.16,
+    "status": "target_hit",
+    "opened_at": "2026-12-14T02:18:41.087963+00:00",
+    "last_checked_at": "2026-12-14T18:00:00+00:00",
+    "close_price": 46500.0,
+    "closed_at": "2026-12-14T18:04:59.999000+00:00"
+  },
+  {
+    "draft_id": "rec-draft-4c69493e2e-1797219698",
+    "symbol": "SOLUSDT",
+    "bias": "bearish",
+    "confidence": 65,
+    "entry": 57.1,
+    "target": 55.53,
+    "stop": 4.0,
+    "status": "stopped_out",
+    "opened_at": "2026-12-14T03:41:42.105636+00:00",
+    "close_price": 57.65,
+    "closed_at": "2026-12-14T03:42:17.942070+00:00"
+  },
+  {
+    "draft_id": "rec-draft-d9e5e82f06-1797224211",
+    "symbol": "AVAXUSDT",
+    "bias": "bearish",
+    "confidence": 65,
+    "entry": 5.7,
+    "target": 5.556,
+    "stop": 4.0,
+    "status": "stopped_out",
+    "opened_at": "2026-12-14T04:56:53.316798+00:00",
+    "close_price": 5.763,
+    "closed_at": "2026-12-14T04:57:21.380591+00:00"
+  },
+  {
+    "draft_id": "rec-draft-697ac5f606-1797226346",
+    "symbol": "SUIUSDT",
+    "bias": "bearish",
+    "confidence": 65,
+    "entry": 0.575,
+    "target": 0.559216,
+    "stop": 4.0,
+    "status": "target_hit",
+    "opened_at": "2026-12-14T05:32:28.147087+00:00",
+    "last_checked_at": "2026-12-14T20:35:00+00:00",
+    "close_price": 0.559216,
+    "closed_at": "2026-12-14T20:44:59.999000+00:00"
+  },
+  {
+    "draft_id": "rec-draft-3b81b3b190-1797227433",
+    "symbol": "ADAUSDT",
+    "bias": "bearish",
+    "confidence": 65,
+    "entry": 0.1248,
+    "target": 0.121,
+    "stop": 0.1261,
+    "status": "stopped_out",
+    "opened_at": "2026-12-14T05:50:42.015724+00:00",
+    "close_price": 0.1261,
+    "closed_at": "2026-12-14T06:08:10.138118+00:00"
+  },
+  {
+    "draft_id": "rec-draft-75037180af-1797228490",
+    "symbol": "BTCUSDT",
+    "bias": "bearish",
+    "confidence": 78,
+    "entry": 47364.02,
+    "target": 48164.16,
+    "stop": 46670.78,
+    "status": "target_hit",
+    "opened_at": "2026-12-14T06:08:20.151379+00:00",
+    "close_price": 47538.4,
+    "closed_at": "2026-12-14T06:09:14.163537+00:00"
+  },
+  {
+    "draft_id": "rec-draft-1827047d22-1797228938",
+    "symbol": "BTCUSDT",
+    "bias": "bearish",
+    "confidence": 65,
+    "entry": 46800.0,
+    "target": 43798.0,
+    "stop": 4.0,
+    "status": "stopped_out",
+    "opened_at": "2026-12-14T06:15:38.590187+00:00",
+    "close_price": 47621.182705300744,
+    "closed_at": "2026-12-14T06:16:28.336286+00:00"
+  },
+  {
+    "draft_id": "rec-draft-c241293072-1797230024",
+    "symbol": "ETHUSDT",
+    "bias": "bearish",
+    "confidence": 75,
+    "entry": 1465.0,
+    "target": 1431.0,
+    "stop": 1485.0,
+    "status": "stopped_out",
+    "opened_at": "2026-12-14T06:33:44.350594+00:00",
+    "close_price": 1485.54,
+    "closed_at": "2026-12-14T06:34:40.219180+00:00"
+  },
+  {
+    "draft_id": "rec-draft-2be6dec791-1797232064",
+    "symbol": "BTCUSDT",
+    "bias": "bearish",
+    "confidence": 65,
+    "entry": 46750.0,
+    "target": 45500.0,
+    "stop": 47500.0,
+    "status": "stopped_out",
+    "ctx": {
+      "fng": 6,
+      "top_ls": 1.71,
+      "retail_ls": 2.17,
+      "stable_24h_m": 29.3
+    },
+    "opened_at": "2026-12-14T07:07:44.725327+00:00",
+    "close_price": 47561.31,
+    "closed_at": "2026-12-14T07:08:02.940231+00:00"
+  },
+  {
+    "draft_id": "rec-draft-0186070f4b-1797233468",
+    "symbol": "BTCUSDT",
+    "bias": "bearish",
+    "confidence": 65,
+    "entry": 46800.0,
+    "target": 45500.0,
+    "stop": 47400.0,
+    "status": "stopped_out",
+    "ctx": {
+      "fng": 6,
+      "top_ls": 1.71,
+      "retail_ls": 2.17,
+      "stable_24h_m": 29.3
+    },
+    "opened_at": "2026-12-14T07:31:08.023851+00:00",
+    "close_price": 47400.0,
+    "closed_at": "2026-12-14T07:39:59.999000+00:00"
+  },
+  {
+    "draft_id": "rec-draft-0a13d0a5ec-1797234548",
+    "symbol": "ETHUSDT",
+    "bias": "bearish",
+    "confidence": 73,
+    "entry": 1465.0,
+    "target": 1430.0,
+    "stop": 1482.0,
+    "status": "stopped_out",
+    "ctx": {
+      "fng": 6,
+      "top_ls": 1.84,
+      "retail_ls": 1.71,
+      "stable_24h_m": 29.3
+    },
+    "opened_at": "2026-12-14T07:49:13.398702+00:00",
+    "close_price": 1483.05,
+    "closed_at": "2026-12-14T07:49:24.372589+00:00"
+  },
+  {
+    "draft_id": "rec-draft-b75f3a1cd8-1797235774",
+    "symbol": "SOLUSDT",
+    "bias": "bearish",
+    "confidence": 65,
+    "entry": 57.55,
+    "target": 55.8,
+    "stop": 58.11,
+    "status": "stopped_out",
+    "ctx": {
+      "fng": 6,
+      "top_ls": 1.61,
+      "retail_ls": 3.04,
+      "stable_24h_m": 68.9
+    },
+    "opened_at": "2026-12-14T08:09:41.104215+00:00",
+    "last_checked_at": "2026-12-14T15:00:00+00:00",
+    "close_price": 58.11,
+    "closed_at": "2026-12-14T15:04:59.999000+00:00"
+  },
+  {
+    "draft_id": "rec-draft-b4c349d0f0-1797238305",
+    "symbol": "XRPUSDT",
+    "bias": "bearish",
+    "confidence": 65,
+    "entry": 0.7815,
+    "target": 0.765,
+    "stop": 0.7839,
+    "status": "target_hit",
+    "ctx": {
+      "fng": 6,
+      "top_ls": 1.33,
+      "retail_ls": 2.21,
+      "stable_24h_m": 68.9
+    },
+    "opened_at": "2026-12-14T08:51:48.581022+00:00",
+    "last_checked_at": "2026-12-14T16:45:00+00:00",
+    "close_price": 0.765,
+    "closed_at": "2026-12-14T16:49:59.999000+00:00"
+  },
+  {
+    "draft_id": "rec-draft-39e30897ae-1797239597",
+    "symbol": "DOGEUSDT",
+    "bias": "bearish",
+    "confidence": 65,
+    "entry": 0.0469,
+    "target": 0.045639,
+    "stop": 4.0,
+    "status": "target_hit",
+    "ctx": {
+      "fng": 6,
+      "top_ls": 1.97,
+      "retail_ls": 1.89,
+      "stable_24h_m": 33.2
+    },
+    "opened_at": "2026-12-14T09:13:22.726252+00:00",
+    "last_checked_at": "2026-12-14T22:30:00+00:00",
+    "close_price": 0.045639,
+    "closed_at": "2026-12-14T22:34:59.999000+00:00"
+  },
+  {
+    "draft_id": "rec-draft-1e6f8558f3-1797241027",
+    "symbol": "AVAXUSDT",
+    "bias": "bearish",
+    "confidence": 65,
+    "entry": 5.64,
+    "target": 5.492,
+    "stop": 5.771,
+    "status": "stopped_out",
+    "ctx": {
+      "fng": 6,
+      "top_ls": 2.33,
+      "retail_ls": 1.57,
+      "stable_24h_m": 33.2
+    },
+    "opened_at": "2026-12-14T09:37:12.880737+00:00",
+    "last_checked_at": "2026-12-14T15:00:00+00:00",
+    "close_price": 5.771,
+    "closed_at": "2026-12-14T15:04:59.999000+00:00"
+  },
+  {
+    "draft_id": "rec-draft-f0441ae9f3-1797243600",
+    "symbol": "SUIUSDT",
+    "bias": "bearish",
+    "confidence": 65,
+    "entry": 0.578,
+    "target": 0.5676,
+    "stop": 4.0,
+    "status": "target_hit",
+    "ctx": {
+      "fng": 6,
+      "top_ls": 1.62,
+      "retail_ls": 1.64,
+      "stable_24h_m": 11.1
+    },
+    "opened_at": "2026-12-14T10:20:04.745977+00:00",
+    "last_checked_at": "2026-12-14T16:45:00+00:00",
+    "close_price": 0.5676,
+    "closed_at": "2026-12-14T16:54:59.999000+00:00"
+  },
+  {
+    "draft_id": "rec-draft-bee5499eca-1797243867",
+    "symbol": "BTCUSDT",
+    "bias": "bearish",
+    "confidence": 65,
+    "entry": 47050.0,
+    "target": 45200.0,
+    "stop": 48164.16,
+    "status": "target_hit",
+    "ctx": {
+      "fng": 6,
+      "top_ls": 1.78,
+      "retail_ls": 2.04,
+      "stable_24h_m": 11.1
+    },
+    "opened_at": "2026-12-14T10:24:27.719489+00:00",
+    "last_checked_at": "2026-12-14T22:45:00+00:00",
+    "close_price": 45200.0,
+    "closed_at": "2026-12-14T22:49:59.999000+00:00"
+  },
+  {
+    "draft_id": "rec-draft-221dfc5093-1797259610",
+    "symbol": "ETHUSDT",
+    "bias": "bearish",
+    "confidence": 72,
+    "entry": 1450.0,
+    "target": 1406.16,
+    "stop": 4.0,
+    "status": "stopped_out",
+    "ctx": {
+      "fng": 6,
+      "top_ls": 1.88,
+      "retail_ls": 2.13,
+      "stable_24h_m": -41.5
+    },
+    "opened_at": "2026-12-14T14:46:51.864291+00:00",
+    "close_price": 1453.38,
+    "closed_at": "2026-12-14T14:46:58.312447+00:00"
+  },
+  {
+    "draft_id": "rec-draft-94c4483949-1797260414",
+    "symbol": "BTCUSDT",
+    "bias": "bearish",
+    "confidence": 65,
+    "entry": 46670.0,
+    "target": 45900.0,
+    "stop": 47100.0,
+    "status": "stopped_out",
+    "ctx": {
+      "fng": 6,
+      "top_ls": 1.78,
+      "retail_ls": 2.16,
+      "stable_24h_m": -41.5
+    },
+    "opened_at": "2026-12-14T15:00:14.329929+00:00",
+    "last_checked_at": "2026-12-14T15:15:00+00:00",
+    "close_price": 47100.0,
+    "closed_at": "2026-12-14T15:19:59.999000+00:00"
+  },
+  {
+    "draft_id": "rec-draft-2922dbe2c8-1797271023",
+    "symbol": "ADAUSDT",
+    "bias": "bearish",
+    "confidence": 65,
+    "entry": 0.122,
+    "target": 0.1195,
+    "stop": 0.1236,
+    "status": "target_hit",
+    "ctx": {
+      "fng": 6,
+      "top_ls": 1.58,
+      "retail_ls": 1.81,
+      "stable_24h_m": -57.9
+    },
+    "opened_at": "2026-12-14T17:57:06.741755+00:00",
+    "last_checked_at": "2026-12-14T20:50:00+00:00",
+    "close_price": 0.1195,
+    "closed_at": "2026-12-14T20:54:59.999000+00:00"
+  },
+  {
+    "draft_id": "rec-draft-7bcdf1e684-1797281939",
+    "symbol": "ETHUSDT",
+    "bias": "bearish",
+    "confidence": 72,
+    "entry": 1440.0,
+    "target": 1411.1,
+    "stop": 4.0,
+    "status": "stopped_out",
+    "ctx": {
+      "fng": 6,
+      "top_ls": 1.96,
+      "retail_ls": 2.09,
+      "stable_24h_m": -65.3
+    },
+    "opened_at": "2026-12-14T20:59:00.412133+00:00",
+    "close_price": 1433.5799999999997,
+    "closed_at": "2026-12-14T20:59:59.042017+00:00"
+  },
+  {
+    "draft_id": "rec-draft-0c5358ea2e-1797302264",
+    "symbol": "BNBUSDT",
+    "bias": "bearish",
+    "confidence": 65,
+    "entry": 432.0,
+    "target": 427.5,
+    "stop": 436.0,
+    "status": "target_hit",
+    "ctx": {
+      "fng": 5,
+      "top_ls": 1.06,
+      "retail_ls": 2.41,
+      "stable_24h_m": -122.2
+    },
+    "opened_at": "2026-12-15T02:37:49.261355+00:00",
+    "last_checked_at": "2026-12-15T04:45:00+00:00",
+    "close_price": 427.5,
+    "closed_at": "2026-12-15T04:49:59.999000+00:00"
+  },
+  {
+    "draft_id": "rec-draft-7e600360c9-1797314931",
+    "symbol": "BNBUSDT",
+    "bias": "bearish",
+    "confidence": 72,
+    "entry": 432.5,
+    "target": 424.38,
+    "stop": 4.0,
+    "status": "stopped_out",
+    "ctx": {
+      "fng": 5,
+      "top_ls": 0.99,
+      "retail_ls": 2.37,
+      "stable_24h_m": -182.7
+    },
+    "opened_at": "2026-12-15T06:08:58.080891+00:00",
+    "close_price": 423.29,
+    "closed_at": "2026-12-15T06:09:35.922645+00:00"
+  },
+  {
+    "draft_id": "rec-draft-096b7d0ae8-1797335451",
+    "symbol": "LINKUSDT",
+    "bias": "bearish",
+    "confidence": 65,
+    "entry": 6.75,
+    "target": 6.5,
+    "stop": 6.98,
+    "status": "stopped_out",
+    "ctx": {
+      "fng": 5,
+      "top_ls": 1.44,
+      "retail_ls": 1.45,
+      "stable_24h_m": -207.0
+    },
+    "opened_at": "2026-12-15T11:50:51.876544+00:00",
+    "last_checked_at": "2026-12-15T12:30:00+00:00",
+    "close_price": 6.98,
+    "closed_at": "2026-12-15T12:34:59.999000+00:00"
+  },
+  {
+    "draft_id": "rec-draft-9174ac7661-1797336936",
+    "symbol": "SUIUSDT",
+    "bias": "bearish",
+    "confidence": 65,
+    "entry": 0.54,
+    "target": 0.525,
+    "stop": 0.55,
+    "status": "stopped_out",
+    "ctx": {
+      "fng": 5,
+      "top_ls": 1.61,
+      "retail_ls": 1.59,
+      "stable_24h_m": -207.0
+    },
+    "opened_at": "2026-12-15T12:15:48.066050+00:00",
+    "last_checked_at": "2026-12-15T12:30:00+00:00",
+    "close_price": 0.55,
+    "closed_at": "2026-12-15T12:34:59.999000+00:00"
+  },
+  {
+    "draft_id": "rec-draft-04ff295994-1797339344",
+    "symbol": "BTCUSDT",
+    "bias": "bearish",
+    "confidence": 73,
+    "entry": 45000.0,
+    "target": 44204.0,
+    "stop": 45450.0,
+    "status": "stopped_out",
+    "ctx": {
+      "fng": 5,
+      "top_ls": 1.88,
+      "retail_ls": 2.5,
+      "stable_24h_m": -185.2
+    },
+    "opened_at": "2026-12-15T12:55:46.278002+00:00",
+    "close_price": 45916.78,
+    "closed_at": "2026-12-15T12:55:55.237425+00:00"
+  },
+  {
+    "draft_id": "rec-draft-641fa7f4c8-1797340558",
+    "symbol": "ETHUSDT",
+    "bias": "bearish",
+    "confidence": 75,
+    "entry": 1365.0,
+    "target": 1325.0,
+    "stop": 1407.01,
+    "status": "stopped_out",
+    "ctx": {
+      "fng": 5,
+      "top_ls": 1.81,
+      "retail_ls": 2.34,
+      "stable_24h_m": -159.8
+    },
+    "opened_at": "2026-12-15T13:15:59.502272+00:00",
+    "last_checked_at": "2026-12-15T18:05:00+00:00",
+    "close_price": 1407.01,
+    "closed_at": "2026-12-15T18:09:59.999000+00:00"
+  },
+  {
+    "draft_id": "rec-draft-6c209c8e6a-1797354862",
+    "symbol": "SOLUSDT",
+    "bias": "bearish",
+    "confidence": 65,
+    "entry": 54.5,
+    "target": 53.52,
+    "stop": 56.0,
+    "status": "stopped_out",
+    "ctx": {
+      "fng": 5,
+      "top_ls": 1.56,
+      "retail_ls": 3.16,
+      "stable_24h_m": 2.0
+    },
+    "opened_at": "2026-12-15T17:14:31.660326+00:00",
+    "last_checked_at": "2026-12-15T18:05:00+00:00",
+    "close_price": 56.0,
+    "closed_at": "2026-12-15T18:09:59.999000+00:00"
+  },
+  {
+    "draft_id": "rec-draft-0a25a22a86-1797357967",
+    "symbol": "XRPUSDT",
+    "bias": "bearish",
+    "confidence": 73,
+    "entry": 0.74,
+    "target": 0.7209,
+    "stop": 0.7505,
+    "status": "stopped_out",
+    "ctx": {
+      "fng": 5,
+      "top_ls": 1.37,
+      "retail_ls": 2.16,
+      "stable_24h_m": 2.0
+    },
+    "opened_at": "2026-12-15T18:06:09.397809+00:00",
+    "close_price": 0.757203864883667,
+    "closed_at": "2026-12-15T18:06:13.879924+00:00"
+  },
+  {
+    "draft_id": "rec-draft-01a5e07294-1797371964",
+    "symbol": "BTCUSDT",
+    "bias": "bearish",
+    "confidence": 65,
+    "entry": 45055.0,
+    "target": 44460.16784,
+    "stop": 45269.7,
+    "status": "stopped_out",
+    "ctx": {
+      "fng": 5,
+      "top_ls": 1.98,
+      "retail_ls": 2.46,
+      "stable_24h_m": -251.2
+    },
+    "opened_at": "2026-12-15T21:59:24.761234+00:00",
+    "last_checked_at": "2026-12-15T22:15:00+00:00",
+    "close_price": 45269.7,
+    "closed_at": "2026-12-15T22:19:59.999000+00:00"
+  },
+  {
+    "draft_id": "rec-draft-73d25d80ea-1797384396",
+    "symbol": "SUIUSDT",
+    "bias": "bearish",
+    "confidence": 68,
+    "entry": 0.5215,
+    "target": 0.5118,
+    "stop": 0.525,
+    "status": "stopped_out",
+    "ctx": {
+      "fng": 6,
+      "top_ls": 1.61,
+      "retail_ls": 1.6,
+      "stable_24h_m": -197.0
+    },
+    "opened_at": "2026-12-16T01:26:36.684682+00:00",
+    "close_price": 0.533,
+    "closed_at": "2026-12-16T01:26:38.162129+00:00"
+  },
+  {
+    "draft_id": "rec-draft-4588ebf4e5-1797395012",
+    "symbol": "LINKUSDT",
+    "bias": "bearish",
+    "confidence": 65,
+    "entry": 6.95,
+    "target": 6.75,
+    "stop": 7.19,
+    "status": "target_hit",
+    "ctx": {
+      "fng": 6,
+      "top_ls": 1.48,
+      "retail_ls": 1.4,
+      "stable_24h_m": -246.4
+    },
+    "opened_at": "2026-12-16T04:23:33.362688+00:00",
+    "last_checked_at": "2026-12-16T15:35:00+00:00",
+    "close_price": 6.75,
+    "closed_at": "2026-12-16T15:44:59.999000+00:00"
+  },
+  {
+    "draft_id": "rec-draft-5ee532d99b-1797396049",
+    "symbol": "SUIUSDT",
+    "bias": "bearish",
+    "confidence": 72,
+    "entry": 0.53,
+    "target": 0.5184,
+    "stop": 4.0,
+    "status": "target_hit",
+    "ctx": {
+      "fng": 6,
+      "top_ls": 1.63,
+      "retail_ls": 1.59,
+      "stable_24h_m": -246.4
+    },
+    "opened_at": "2026-12-16T04:40:55.033562+00:00",
+    "last_checked_at": "2026-12-16T14:20:00+00:00",
+    "close_price": 0.5184,
+    "closed_at": "2026-12-16T14:24:59.999000+00:00"
+  },
+  {
+    "draft_id": "rec-draft-3a2d0a5d2b-1797409750",
+    "symbol": "ADAUSDT",
+    "bias": "bearish",
+    "confidence": 65,
+    "entry": 0.1185,
+    "target": 0.1135,
+    "stop": 20.0,
+    "status": "open",
+    "ctx": {
+      "fng": 6,
+      "top_ls": 1.7,
+      "retail_ls": 1.81,
+      "stable_24h_m": -245.8
+    },
+    "opened_at": "2026-12-16T08:29:19.463851+00:00",
+    "last_checked_at": "2026-12-16T23:15:00+00:00"
+  },
+  {
+    "draft_id": "rec-draft-85bb6a8437-1797410955",
+    "symbol": "BTCUSDT",
+    "bias": "bearish",
+    "confidence": 72,
+    "entry": 43500.0,
+    "target": 42839.08,
+    "stop": 44587.09,
+    "status": "target_hit",
+    "ctx": {
+      "fng": 6,
+      "top_ls": 2.01,
+      "retail_ls": 2.85,
+      "stable_24h_m": -245.8
+    },
+    "opened_at": "2026-12-16T08:49:22.742816+00:00",
+    "last_checked_at": "2026-12-16T15:35:00+00:00",
+    "close_price": 42839.08,
+    "closed_at": "2026-12-16T15:39:59.999000+00:00"
+  },
+  {
+    "draft_id": "rec-draft-b4bd59ffab-1797412009",
+    "symbol": "ETHUSDT",
+    "bias": "bearish",
+    "confidence": 68,
+    "entry": 1390.0,
+    "target": 1328.37,
+    "stop": 1427.58,
+    "status": "target_hit",
+    "ctx": {
+      "fng": 6,
+      "top_ls": 2.01,
+      "retail_ls": 2.17,
+      "stable_24h_m": -245.8
+    },
+    "opened_at": "2026-12-16T09:06:55.804807+00:00",
+    "last_checked_at": "2026-12-16T15:00:00+00:00",
+    "close_price": 1328.37,
+    "closed_at": "2026-12-16T15:04:59.999000+00:00"
+  },
+  {
+    "draft_id": "rec-draft-8d948080fb-1797420372",
+    "symbol": "SUIUSDT",
+    "bias": "bearish",
+    "confidence": 65,
+    "entry": 0.52,
+    "target": 0.5068,
+    "stop": 0.5352,
+    "status": "open",
+    "ctx": {
+      "fng": 6,
+      "top_ls": 1.67,
+      "retail_ls": 1.58,
+      "stable_24h_m": -273.8
+    },
+    "opened_at": "2026-12-16T11:26:24.260060+00:00",
+    "last_checked_at": "2026-12-16T23:15:00+00:00"
+  },
+  {
+    "draft_id": "rec-draft-2875e70380-1797424574",
+    "symbol": "ETHUSDT",
+    "bias": "bearish",
+    "confidence": 65,
+    "entry": 1360.0,
+    "target": 1346.23,
+    "stop": 1379.36,
+    "status": "stopped_out",
+    "ctx": {
+      "fng": 6,
+      "top_ls": 2.0,
+      "retail_ls": 2.33,
+      "stable_24h_m": -228.5
+    },
+    "opened_at": "2026-12-16T12:36:18.505637+00:00",
+    "last_checked_at": "2026-12-16T13:00:00+00:00",
+    "close_price": 1379.36,
+    "closed_at": "2026-12-16T13:04:59.999000+00:00"
+  },
+  {
+    "draft_id": "rec-draft-9ffefbf445-1797428531",
+    "symbol": "BNBUSDT",
+    "bias": "bearish",
+    "confidence": 65,
+    "entry": 424.0,
+    "target": 417.57,
+    "stop": 430.25,
+    "status": "target_hit",
+    "ctx": {
+      "fng": 6,
+      "top_ls": 1.04,
+      "retail_ls": 2.31
+    },
+    "opened_at": "2026-12-16T13:42:12.494081+00:00",
+    "last_checked_at": "2026-12-16T15:40:00+00:00",
+    "close_price": 417.57,
+    "closed_at": "2026-12-16T15:44:59.999000+00:00"
+  },
+  {
+    "draft_id": "rec-draft-f27d7f18e3-1797429767",
+    "symbol": "XRPUSDT",
+    "bias": "bearish",
+    "confidence": 65,
+    "entry": 0.73,
+    "target": 0.719,
+    "stop": 0.75,
+    "status": "target_hit",
+    "ctx": {
+      "fng": 6,
+      "top_ls": 1.42,
+      "retail_ls": 2.16,
+      "stable_24h_m": -241.5
+    },
+    "opened_at": "2026-12-16T14:02:48.192969+00:00",
+    "last_checked_at": "2026-12-16T16:00:00+00:00",
+    "close_price": 0.719,
+    "closed_at": "2026-12-16T16:04:59.999000+00:00"
+  },
+  {
+    "draft_id": "rec-draft-6047cdda4a-1797435217",
+    "symbol": "SUIUSDT",
+    "bias": "bearish",
+    "confidence": 69,
+    "entry": 0.512,
+    "target": 0.5002,
+    "stop": 0.5225,
+    "status": "stopped_out",
+    "ctx": {
+      "fng": 6,
+      "top_ls": 1.67,
+      "retail_ls": 1.59,
+      "stable_24h_m": -188.7
+    },
+    "opened_at": "2026-12-16T15:33:46.844041+00:00",
+    "last_checked_at": "2026-12-16T18:40:00+00:00",
+    "close_price": 0.5225,
+    "closed_at": "2026-12-16T18:49:59.999000+00:00"
+  },
+  {
+    "draft_id": "rec-draft-2792435411-1797437628",
+    "symbol": "BTCUSDT",
+    "bias": "bearish",
+    "confidence": 83,
+    "entry": 42780.0,
+    "target": 42000.0,
+    "stop": 43554.0,
+    "status": "stopped_out",
+    "ctx": {
+      "fng": 6,
+      "top_ls": 2.21,
+      "retail_ls": 2.96,
+      "stable_24h_m": -188.7
+    },
+    "opened_at": "2026-12-16T16:13:55.673875+00:00",
+    "last_checked_at": "2026-12-16T18:50:00+00:00",
+    "close_price": 43554.0,
+    "closed_at": "2026-12-16T18:54:59.999000+00:00"
+  }
+]

@@ -1,0 +1,116 @@
+{
+  "version": "full-intelligence-1.0",
+  "symbol": "BTCUSDT",
+  "market": "spot",
+  "generated_at": "2026-12-08T12:00:00+00:00",
+  "price": 98450.0,
+  "price_change_pct": 1.23,
+  "quote_volume": 28500000000.0,
+  "fresh": true,
+  "universe": {
+    "fresh": true,
+    "btc_dominance_pct": 57.2,
+    "usdt_dominance_pct": 8.4,
+    "market_cap_change_24h_pct": 0.8,
+    "regime_label": "accumulation",
+    "regime_summary": "BTC dominance stable, altcoins lagging",
+    "scalping_filter": "neutral",
+    "active_symbols": {
+      "spot": 150,
+      "futures": 145
+    }
+  },
+  "derivatives": {
+    "funding_rate_pct": 0.012,
+    "funding_state": "normal",
+    "funding_zscore": 0.3,
+    "open_interest": 18500.0,
+    "open_interest_change_pct": 2.1,
+    "open_interest_zscore": 0.8,
+    "price_oi_classification": "price_up_oi_up",
+    "derivatives_description": "Price and OI rising together - bullish momentum",
+    "liquidations_1m": 1250000.0
+  },
+  "basis": {
+    "readiness": "ready",
+    "basis_pct": 0.15,
+    "basis_state": "contango",
+    "mark_basis_pct": 0.18,
+    "robust_zscore": 0.2,
+    "movement": "stable"
+  },
+  "orderbook_flow": {
+    "spread_bps": 1.5,
+    "imbalance": 0.12,
+    "delta": 4500000.0,
+    "cvd": 12000000.0,
+    "volume_zscore": 1.2,
+    "trade_rate": 85.0,
+    "walls": [
+      {
+        "side": "bid",
+        "price": 98200.0,
+        "notional_usdt": 4500000.0,
+        "distance_pct": 0.25,
+        "robust_zscore": 2.1
+      },
+      {
+        "side": "ask",
+        "price": 98700.0,
+        "notional_usdt": 3800000.0,
+        "distance_pct": 0.25,
+        "robust_zscore": 1.8
+      }
+    ],
+    "liquidity_gaps": [
+      {
+        "direction": "up",
+        "width_pct": 0.8,
+        "vacuum_score": 1.5
+      }
+    ],
+    "large_trade": {
+      "side": "buy",
+      "notional": 2500000.0,
+      "price": 98450.0
+    }
+  },
+  "regime_signal": {
+    "regime": "bullish",
+    "signal_score": 0.72,
+    "signal_confidence": 0.68,
+    "signal_summary": "Multiple confluence factors support upside",
+    "risk_level": "medium",
+    "data_fresh": true
+  },
+  "chart": {
+    "interval": "4h",
+    "trend": "bullish",
+    "last_price": 98450.0,
+    "ema20": 97200.0,
+    "ema50": 95800.0,
+    "ema200": 92100.0,
+    "rsi14": 62.5,
+    "macd_histogram": 245.0,
+    "support": 96800.0,
+    "resistance": 100000.0,
+    "signal_status": "buy",
+    "signal_strength": 0.65
+  },
+  "news": [
+    {
+      "title": "Bitcoin ETF inflows continue for 5th straight week",
+      "sentiment": "bullish",
+      "event_type": "institutional",
+      "importance": "high",
+      "published_at": "2026-12-08T08:00:00+00:00"
+    },
+    {
+      "title": "Fed signals potential rate cuts in Q1 2027",
+      "sentiment": "bullish",
+      "event_type": "macro",
+      "importance": "high",
+      "published_at": "2026-12-07T18:00:00+00:00"
+    }
+  ]
+}

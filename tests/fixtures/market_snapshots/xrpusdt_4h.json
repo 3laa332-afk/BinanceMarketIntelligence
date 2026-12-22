@@ -1,0 +1,102 @@
+{
+  "version": "full-intelligence-1.0",
+  "symbol": "XRPUSDT",
+  "market": "spot",
+  "generated_at": "2026-12-08T12:00:00+00:00",
+  "price": 2.45,
+  "price_change_pct": 5.2,
+  "quote_volume": 3200000000.0,
+  "fresh": true,
+  "universe": {
+    "fresh": true,
+    "btc_dominance_pct": 57.2,
+    "usdt_dominance_pct": 8.4,
+    "market_cap_change_24h_pct": 0.8,
+    "regime_label": "accumulation",
+    "regime_summary": "BTC dominance stable, altcoins lagging",
+    "scalping_filter": "neutral",
+    "active_symbols": {
+      "spot": 150,
+      "futures": 145
+    }
+  },
+  "derivatives": {
+    "funding_rate_pct": 0.035,
+    "funding_state": "elevated",
+    "funding_zscore": 2.1,
+    "open_interest": 1850.0,
+    "open_interest_change_pct": 8.5,
+    "open_interest_zscore": 2.2,
+    "price_oi_classification": "price_up_oi_up",
+    "derivatives_description": "Explosive OI growth with price surge",
+    "liquidations_1m": 650000.0
+  },
+  "basis": {
+    "readiness": "ready",
+    "basis_pct": 0.35,
+    "basis_state": "contango",
+    "mark_basis_pct": 0.4,
+    "robust_zscore": 1.5,
+    "movement": "widening_fast"
+  },
+  "orderbook_flow": {
+    "spread_bps": 3.0,
+    "imbalance": 0.35,
+    "delta": 2100000.0,
+    "cvd": 4500000.0,
+    "volume_zscore": 2.5,
+    "trade_rate": 120.0,
+    "walls": [
+      {
+        "side": "bid",
+        "price": 2.40,
+        "notional_usdt": 3200000.0,
+        "distance_pct": 2.04,
+        "robust_zscore": 3.1
+      }
+    ],
+    "liquidity_gaps": [
+      {
+        "direction": "up",
+        "width_pct": 1.8,
+        "vacuum_score": 2.8
+      }
+    ],
+    "large_trade": {
+      "side": "buy",
+      "notional": 2800000.0,
+      "price": 2.45
+    }
+  },
+  "regime_signal": {
+    "regime": "bullish",
+    "signal_score": 0.85,
+    "signal_confidence": 0.78,
+    "signal_summary": "Parabolic move with extreme volume",
+    "risk_level": "high",
+    "data_fresh": true
+  },
+  "chart": {
+    "interval": "4h",
+    "trend": "bullish",
+    "last_price": 2.45,
+    "ema20": 2.28,
+    "ema50": 2.15,
+    "ema200": 1.95,
+    "rsi14": 78.0,
+    "macd_histogram": 0.045,
+    "support": 2.30,
+    "resistance": 2.55,
+    "signal_status": "buy",
+    "signal_strength": 0.88
+  },
+  "news": [
+    {
+      "title": "Ripple wins major legal victory vs SEC",
+      "sentiment": "bullish",
+      "event_type": "legal",
+      "importance": "critical",
+      "published_at": "2026-12-08T10:00:00+00:00"
+    }
+  ]
+}
